@@ -2,7 +2,7 @@
 <br>
 <p align="center"> <img src="https://www.multiplicalia.com/wp-content/uploads/2018/08/google-cloud.jpg" width="350" height="200"/> </p>
 
-Al igual que Amazon Web Services, Google Cloud se destaca por ofrecer herramientas y servicios de tipo **Saas** (Software como servicio), **Paas** (Plataforma como servicio) e **Iaas** (Infraestructura como servicio)
+Al igual que Amazon Web Services, Google Cloud se destaca por ofrecer herramientas y servicios de tipo **Saas** (Software como servicio), **Paas** (Plataforma como servicio) e **Iaas** (Infraestructura como servicio). Definiendo de una manera mas concreta como una plataforma que ofrece los recursos antes mencionados para cualquier persona empresa u organización que desee contratar sus servicios, yendo desde ejemplos como el machine learning, big data, entre muchos otros más. (Ordorica, 2020)
 
 # Características
 * Ofrece el uso de entornos híbridos y la multinube, es decir se puede usar uno de sus entornos como Looker para usar como base de 50 diferentes dialectos de código SQL además de la multinube
