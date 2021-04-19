@@ -19,6 +19,3 @@ Los ejemplos antes citados son tan solo servicios de lo mas conocidos que podemo
 
 ## IaaS (Infraestructura como servicio)
 Como su nombre mismo lo especifica, este se identifica por contratar y hacer uso de infraestructuras electrónicas, tales como servidores, routers, racks, datacenters, hardware y demás herramientas que posibilitan la transmisión y el almacenamiento de datos. En este tipo de modelo IaaS, se utiliza lo que es necesario según la demanda de la empresa y se paga solamente lo que se usa (Grapsas, 2018).
-# Bibliografía
-
-Grapsas , Tatiana(2018). _¿Qué es cloud computing o computación en la nube? Conoce sobre el término a continuación._ Recuperado de: https://rockcontent.com/es/blog/computacion-en-la-nube/
