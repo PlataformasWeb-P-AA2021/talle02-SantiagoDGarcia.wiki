@@ -24,5 +24,6 @@ Se pueden destacar *Amazon EC2* las cuales nos ofrecen el uso de servidores virt
 ## Bases de Datos
 Como ya mencionamos amazon ofrece todos los tipos de servicios computaciones en la nube, se puede hacer uso de *Amazon Aurora* que nos permite hacer uso de una base de datos relacional que asegura ser "de alto rendimiento". (AWS, 2020). O si deseamos otro tipos de servicios mas diversos se puede mencionar *Amazon ElastiCache* un sistema de almacenamiento de cache en memoria.
 ## Machine Learning
-
+Existen alrededor de 33 servicios relacionados para machine learning entre los que mas destacan esta *Amazon SageMaker* que nos permite crear y darle "entrenamiento" a un modelo de Machine Learning con el que se podrá integrar posteriormente a escala, o también el uso de inteligencia artificial por parte de *IA aumentada de Amazon* la cual se destaca por "implemente con facilidad las revisiones humanas de las predicciones del aprendizaje automático". (AWS, 2020)
 ## Almacenamiento
+Amazon además nos ofrece diferentes servicios de almacenamiento de informacion como *Amazon Simple Storage Service (S3)* el cual es un almacenamiento escalable en la nube, se entiende por escalable al uso (si hace se lo desea) de un espacio mucho mayor al que contratamos al inicio sin ningún tipo de restricción. También existen otros servicios como *Amazon S3 Glacier* en el cual si nuestro fin es solo tener un almacenamiento de archivos en la nube a bajo costo será una de las mejores opciones
