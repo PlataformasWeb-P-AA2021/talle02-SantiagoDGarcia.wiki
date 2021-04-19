@@ -9,3 +9,6 @@ Al igual que Amazon Web Services, Google Cloud se destaca por ofrecer herramient
 > Te ofrecemos la flexibilidad de migrar, crear y optimizar aplicaciones en entornos híbridos y multinube, a la vez que reduces la dependencia de proveedores, aprovechas las mejores soluciones y cumples los requisitos normativos. (Google Cloud, 2019)
 * Ofrecimiento de tecnología y código flexible además del software libre 
 * Ofrecimiento del sistemas de Partners para impulsar los proyectos que desarrollemos, google te permite que se consiga una inversión adicional en los proyectos que se desarrollan de esta manera agilizar y mejorar el proceso de desarrollo
+
+# Tipos de productos
+La plataforma de Google Cloud ofrece gran muktiud de servicios siendo una de sus ventajas para escogerlo la oferta de "Los nuevos clientes reciben 300 USD en crédito gratuito para invertirlos en Google Cloud. Todos los clientes pueden disfrutar del uso gratuito de más de 20 productos" (Google Cloud, 2020). Aqui se abordaran los que se consideran principales, para mayor informacion puede dirigirse a la [página oficial.](https://cloud.google.com/).
